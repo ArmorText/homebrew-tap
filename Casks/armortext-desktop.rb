@@ -1,11 +1,11 @@
 cask "armortext-desktop" do
   arch arm: "mac64a", intel: "mac64"
 
-  version "0.37.14"
-  sha256 arm:   "0df24e70761c5fa386a8884c8d563925e3102253958fb04c670adb2547c3e429",
-         intel: "1286dec648f75f47f29619b7caf1fd6226477359c40d8e03e53fce7aab508355"
+  version "2.0.0"
+  sha256 arm:   "3885431e477043631dd6262c4634f2c94cd150b29c85e91229eccd8b119becea",
+         intel: "7febb14d135c1982207df2f31bc713d3685699c105bd81d4ccf05ea9fde8eb13"
 
-  url "https://cdn.armortext.com/development/downloads/desktop/release/#{version}/ArmorText-#{version}-#{arch}.dmg"
+  url "https://downloads.armortext.co/desktop/release/#{version}/ArmorText-#{version}-#{arch}.dmg"
   name "ArmorText"
   desc "ArmorText Desktop Messaging Client"
   homepage "https://armortext.com/"
