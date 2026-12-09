@@ -40,12 +40,21 @@ brew install --cask armortext/tap/armortext-desktop-debug
 
 ## Maintenance and Updates
 
-To ensure you are running the latest version of ArmorText (currently **0.35.15**):
+To ensure you are running the latest version of ArmorText (currently **2.0.0**, for Intel and Apple Silicon):
 
 ```bash
 brew update
 brew upgrade armortext-desktop
 ```
+
+### Legacy builds
+The previous Intel-only casks (0.35.15) are kept on the `legacy` branch of this tap. To install from it, switch the tapped repository to that branch:
+
+```bash
+git -C "$(brew --repository armortext/tap)" checkout legacy
+```
+
+The `legacy` branch gets no new versions. Switch back with `checkout main` to receive 2.0.0 and later.
 
 ## Troubleshooting
 
@@ -67,7 +76,7 @@ brew info --cask armortext-desktop
 
 ## Other Platforms
 
-This tap specifically supports **macOS (64-bit)**. For Windows (64-bit/32-bit) or Linux (64-bit) installers, please visit our official download portal:
+This tap specifically supports **macOS on Intel and Apple Silicon**. For Windows (64-bit/32-bit) or Linux (64-bit) installers, please visit our official download portal:
 
 👉 [**ArmorText Download Portal**](https://portal.armortext.co/#!/download/desktop)
 
