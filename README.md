@@ -3,7 +3,7 @@
 This is the official [Homebrew](https://brew.sh/) tap for **ArmorText**. It provides a streamlined way to install and manage the ArmorText Desktop Client on macOS via the command line, modeled after the official HashiCorp distribution style.
 
 > [!NOTE]
-> You are reading the `ga/universal` branch: ArmorText **2.0.0**, a single universal dmg that runs on Intel and Apple Silicon, from the production downloads. `ga/` carries public releases, normally the version we recommend running in production.
+> You are reading the `ea/universal` branch: ArmorText **2.0.0**, a single universal dmg that runs on Intel and Apple Silicon, from the production downloads. `ea/` carries releases for early adopters, ahead of the public release.
 
 ---
 
@@ -22,7 +22,7 @@ brew tap armortext/tap
 brew install armortext-desktop
 ```
 
-A new tap follows the default branch. To follow `ga/universal` instead, see [Release tracks](#release-tracks).
+A new tap follows the default branch. To follow `ea/universal` instead, see [Release tracks](#release-tracks).
 
 ## Available Build Flavors
 
@@ -64,7 +64,7 @@ So there are six branches: `ga/multi-arch`, `ga/universal`, `ea/multi-arch`, `ea
 
 ### Following a track
 
-Homebrew updates a tap from the branch that the tap's `origin/HEAD` points to. To follow `ga/universal`, first fetch the tap's branches, because `brew update` fetches only the one it follows:
+Homebrew updates a tap from the branch that the tap's `origin/HEAD` points to. To follow `ea/universal`, first fetch the tap's branches, because `brew update` fetches only the one it follows:
 
 ```bash
 git -C "$(brew --repository armortext/tap)" fetch origin
@@ -73,7 +73,7 @@ git -C "$(brew --repository armortext/tap)" fetch origin
 Then point the tap at the branch:
 
 ```bash
-git -C "$(brew --repository armortext/tap)" remote set-head origin ga/universal
+git -C "$(brew --repository armortext/tap)" remote set-head origin ea/universal
 ```
 
 Then update and upgrade as usual:
@@ -86,7 +86,7 @@ brew update
 brew upgrade armortext-desktop
 ```
 
-Use any of the six branch names in place of `ga/universal`. To go back to the tap's default branch:
+Use any of the six branch names in place of `ea/universal`. To go back to the tap's default branch:
 
 ```bash
 git -C "$(brew --repository armortext/tap)" remote set-head origin --auto
