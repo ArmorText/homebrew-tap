@@ -1,8 +1,8 @@
 cask "armortext-desktop" do
-  version "2.0.0"
-  sha256 "9e54f564b2c7e6cd928cc7a1484566a7616415399c96e9b43083b594f0d8f3b1"
+  version "2.0.1"
+  sha256 "f5a5a2285073467ebc48e615fcd4a7cbeccc9b0fc6e98409685d43ce256900f2"
 
-  url "https://downloads.armortext.co/desktop/release/#{version}/ArmorText-#{version}-mac64u.dmg"
+  url "https://cdn.armortext.com/development/downloads/desktop/release/#{version}/ArmorText-#{version}-mac64u.dmg"
   name "ArmorText"
   desc "ArmorText Desktop Messaging Client"
   homepage "https://armortext.com/"
