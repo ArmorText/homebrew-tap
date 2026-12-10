@@ -2,6 +2,9 @@
 
 This is the official [Homebrew](https://brew.sh/) tap for **ArmorText**. It provides a streamlined way to install and manage the ArmorText Desktop Client on macOS via the command line, modeled after the official HashiCorp distribution style.
 
+> [!NOTE]
+> You are reading the `ga/universal` branch: ArmorText **2.0.0**, a single universal dmg that runs on Intel and Apple Silicon, from the production downloads. `ga/` carries public releases, normally the version we recommend running in production.
+
 ---
 
 ## How do I use these?
@@ -19,13 +22,15 @@ brew tap armortext/tap
 brew install armortext-desktop
 ```
 
+A new tap follows the default branch. To follow `ga/universal` instead, see [Release tracks](#release-tracks).
+
 ## Available Build Flavors
 
 We provide multiple builds of the desktop client to support different use cases.
 
 | Build Flavor | Installation Command | Description |
 | :--- | :--- | :--- |
-| **Release** | `brew install armortext/tap/armortext-desktop` | The official stable production build (Recommended). |
+| **Release** | `brew install armortext/tap/armortext-desktop` | The release build (Recommended). |
 | **Debug** | `brew install armortext/tap/armortext-desktop-debug` | Build intended for troubleshooting and development. |
 
 > [!IMPORTANT]
@@ -34,18 +39,75 @@ We provide multiple builds of the desktop client to support different use cases.
 ```bash
 brew uninstall armortext-desktop
 brew install --cask armortext/tap/armortext-desktop-debug
-``` 
+```
+
+---
+
+## Release tracks
+
+Each branch of this tap is a track and a build. The track says which releases it carries:
+
+| Track | Carries |
+| :--- | :--- |
+| `ga/` | Public releases, normally the version we recommend running in production. |
+| `ea/` | Releases for early adopters, ahead of the public release. |
+| `dev/` | Our internal track, built from the development downloads. |
+
+The build says what you download:
+
+| Build | Downloads |
+| :--- | :--- |
+| `multi-arch` | One dmg per architecture, intel and apple silicon. |
+| `universal` | A single universal dmg that runs on intel and apple silicon. |
+
+So there are six branches: `ga/multi-arch`, `ga/universal`, `ea/multi-arch`, `ea/universal`, `dev/multi-arch` and `dev/universal`.
+
+### Following a track
+
+Homebrew updates a tap from the branch that the tap's `origin/HEAD` points to. To follow `ga/universal`, first fetch the tap's branches, because `brew update` fetches only the one it follows:
+
+```bash
+git -C "$(brew --repository armortext/tap)" fetch origin
+```
+
+Then point the tap at the branch:
+
+```bash
+git -C "$(brew --repository armortext/tap)" remote set-head origin ga/universal
+```
+
+Then update and upgrade as usual:
+
+```bash
+brew update
+```
+
+```bash
+brew upgrade armortext-desktop
+```
+
+Use any of the six branch names in place of `ga/universal`. To go back to the tap's default branch:
+
+```bash
+git -C "$(brew --repository armortext/tap)" remote set-head origin --auto
+```
+
+> [!WARNING]
+> `brew upgrade` installs whatever version the followed branch carries, older or newer. Moving from a `dev/` branch to an `ea/` or `ga/` branch can replace the app with an earlier version.
 
 ---
 
 ## Maintenance and Updates
 
-To ensure you are running the latest version of ArmorText (currently **0.35.15**):
+To ensure you are running the latest version on this branch (currently **2.0.0**):
 
 ```bash
 brew update
 brew upgrade armortext-desktop
 ```
+
+### Legacy builds
+The previous Intel-only casks (0.35.15) are kept on the `legacy` branch of this tap. It gets no new versions. To follow it, fetch and point the tap at it as described in [Following a track](#following-a-track), with `legacy` as the branch name.
 
 ## Troubleshooting
 
@@ -63,11 +125,17 @@ To check the installed version, installation path, and metadata:
 brew info --cask armortext-desktop
 ```
 
+To check which branch the tap follows:
+
+```bash
+git -C "$(brew --repository armortext/tap)" symbolic-ref --short refs/remotes/origin/HEAD
+```
+
 ---
 
 ## Other Platforms
 
-This tap specifically supports **macOS (64-bit)**. For Windows (64-bit/32-bit) or Linux (64-bit) installers, please visit our official download portal:
+This tap specifically supports **macOS on Intel and Apple Silicon**. For Windows (64-bit/32-bit) or Linux (64-bit) installers, please visit our official download portal:
 
 👉 [**ArmorText Download Portal**](https://portal.armortext.co/#!/download/desktop)
 
