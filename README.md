@@ -76,6 +76,12 @@ Then point the tap at the branch:
 git -C "$(brew --repository armortext/tap)" remote set-head origin ga/multi-arch
 ```
 
+Then check the branch out. If you have ever run a Homebrew developer command, `brew update` returns the tap to the branch it was on, so the casks would not change without this:
+
+```bash
+git -C "$(brew --repository armortext/tap)" checkout ga/multi-arch
+```
+
 Then update and upgrade as usual:
 
 ```bash
@@ -86,10 +92,14 @@ brew update
 brew upgrade armortext-desktop
 ```
 
-Use any of the six branch names in place of `ga/multi-arch`. To go back to the tap's default branch:
+Use any of the six branch names in place of `ga/multi-arch`, in both the `set-head` and the `checkout`. To go back to the tap's default branch, `main`, point the tap at it and check it out the same way:
 
 ```bash
 git -C "$(brew --repository armortext/tap)" remote set-head origin --auto
+```
+
+```bash
+git -C "$(brew --repository armortext/tap)" checkout main
 ```
 
 > [!WARNING]
@@ -107,7 +117,7 @@ brew upgrade armortext-desktop
 ```
 
 ### Legacy builds
-The previous Intel-only casks (0.35.15) are kept on the `legacy` branch of this tap. It gets no new versions. To follow it, fetch and point the tap at it as described in [Following a track](#following-a-track), with `legacy` as the branch name.
+The previous Intel-only casks (0.35.15) are kept on the `legacy` branch of this tap. It gets no new versions. To follow it, fetch, point the tap at it and check it out as described in [Following a track](#following-a-track), with `legacy` as the branch name.
 
 ## Troubleshooting
 
