@@ -41,6 +41,17 @@ brew uninstall armortext-desktop
 brew install --cask armortext/tap/armortext-desktop-debug
 ```
 
+
+## Command-line client
+
+The `armortext` command (CLI and MCP server, for agents and scripts) is a formula:
+
+```bash
+brew install armortext/tap/armortext-cli
+```
+
+It installs the npm package `@armortext/client-cli` from the development downloads and needs Node, which Homebrew brings. The same package is on our internal npm registry for Yarn installs.
+
 ---
 
 ## Release tracks
