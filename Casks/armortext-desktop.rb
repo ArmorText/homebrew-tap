@@ -1,6 +1,6 @@
 cask "armortext-desktop" do
   version "3.0.0"
-  sha256 "b9fce16c3dd142f705c482571c756ae52714bbd39f36d47f1f03351078caae5f"
+  sha256 "63118d79e29fc308a9907c9ada6a18bfc0875dfdb45cba3f9c23b3bdebc3d91c"
 
   url "https://downloads.armortext.co/desktop/release/#{version}/ArmorText-#{version}-mac64u.dmg"
   name "ArmorText"
