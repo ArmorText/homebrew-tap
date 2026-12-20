@@ -3,7 +3,7 @@
 This is the official [Homebrew](https://brew.sh/) tap for **ArmorText**. It provides a streamlined way to install and manage the ArmorText Desktop Client on macOS via the command line, modeled after the official HashiCorp distribution style.
 
 > [!NOTE]
-> You are reading the `dev/universal` branch: ArmorText **3.0.0**, a single universal dmg that runs on Intel and Apple Silicon, from the development downloads. `dev/` carries our internal track, built from the development downloads.
+> You are reading the `dev/universal` branch: ArmorText **3.0.0**, a single universal dmg that runs on Intel and Apple Silicon, from the production downloads. `dev/` carries our internal track, from the production downloads.
 
 ---
 
@@ -62,7 +62,7 @@ Each branch of this tap is a track and a build. The track says which releases it
 | :--- | :--- |
 | `ga/` | Public releases, normally the version we recommend running in production. |
 | `ea/` | Releases for early adopters, ahead of the public release. |
-| `dev/` | Our internal track, built from the development downloads. |
+| `dev/` | Our internal track, from the production downloads. |
 
 The build says what you download:
 
