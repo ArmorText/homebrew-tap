@@ -2,10 +2,10 @@ cask "armortext-desktop-debug" do
   arch arm: "mac64a", intel: "mac64"
 
   version "3.0.0"
-  sha256 arm:   "03354283303dc99d943da61a04218a15b8f6d20ba3819748679926349de80d36",
-         intel: "c18dcbe08345731a14372abfba9118af78824ea16a1f348eae68b0a52d48eac8"
+  sha256 arm:   "d65e78626828e7da6e31ddab369c18e3f45bb84a3c48034e3b5392a9133b304e",
+         intel: "ab2a036373c00ffec3d24b7d5d013b23a86c44aa0b87a7b17ec2d5a94f9facb8"
 
-  url "https://cdn.armortext.com/development/downloads/desktop/debug/#{version}/ArmorText-#{version}-#{arch}.dmg"
+  url "https://downloads.armortext.co/desktop/debug/#{version}/ArmorText-#{version}-#{arch}.dmg"
   name "ArmorText (Debug)"
   desc "ArmorText Desktop Messaging Client (Debug Build)"
   homepage "https://armortext.com/"
