@@ -1,6 +1,6 @@
 # ArmorText Homebrew Tap
 
-This is the official [Homebrew](https://brew.sh/) tap for **ArmorText**. It provides a streamlined way to install and manage the ArmorText Desktop Client on macOS via the command line, modeled after the official HashiCorp distribution style.
+This is the official [Homebrew](https://brew.sh/) tap for **ArmorText**. It provides a streamlined way to install and manage the ArmorText Desktop Client on macOS via the command line.
 
 ---
 
