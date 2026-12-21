@@ -1,6 +1,6 @@
 # ArmorText Homebrew Tap
 
-This is the official [Homebrew](https://brew.sh/) tap for **ArmorText**. It provides a streamlined way to install and manage the ArmorText Desktop Client on macOS via the command line, modeled after the official HashiCorp distribution style.
+This is the official [Homebrew](https://brew.sh/) tap for **ArmorText**. It provides a streamlined way to install and manage the ArmorText Desktop Client on macOS via the command line.
 
 > [!NOTE]
 > You are reading the `ga/universal` branch: ArmorText **2.0.0**, a single universal dmg that runs on Intel and Apple Silicon, from the production downloads. `ga/` carries public releases, normally the version we recommend running in production.
