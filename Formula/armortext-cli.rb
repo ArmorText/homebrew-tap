@@ -1,8 +1,8 @@
 class ArmortextCli < Formula
   desc "ArmorText command-line client and MCP server (the armortext command)"
   homepage "https://armortext.com/"
-  url "https://cdn.armortext.com/development/downloads/cli/0.3.0/armortext-client-cli-0.3.0.tgz"
-  sha256 "49f02a826c67d927fb7f2f607f847073c8d58a3999246f7de9bf57befdc9e980"
+  url "https://cdn.armortext.com/development/downloads/cli/0.9.0/armortext-client-cli-0.9.0.tgz"
+  sha256 "52731dad92d3d4bced462582816c9dff090e696ab3d7ac61a811b5ab85605987"
   license :cannot_represent
 
   depends_on "node"
