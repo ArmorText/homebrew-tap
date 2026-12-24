@@ -1,6 +1,6 @@
 cask "armortext-desktop-debug" do
-  version "2.0.7"
-  sha256 "b3ee09cbc3545fa4772985ea498a09687dcdbf4b6ba85e22788b039e0743fa7d"
+  version "2.0.8"
+  sha256 "7ec64b092bc3cc77c5119af8b7b188d69266cf5c25e3267c1483c2fce43cf276"
 
   url "https://downloads.armortext.co/desktop/debug/#{version}/ArmorText-#{version}-mac64u.dmg"
   name "ArmorText (Debug)"
