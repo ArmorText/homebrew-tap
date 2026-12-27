@@ -3,8 +3,8 @@ require "json"
 class ArmortextCli < Formula
   desc "ArmorText command-line client and MCP server (the armortext command)"
   homepage "https://armortext.com/"
-  url "https://cdn.armortext.com/development/downloads/cli/0.14.2/armortext-client-cli-0.14.2.tgz"
-  sha256 "e31ddb60c17a917681bea36a49da3d136974d440bc0b1e870f88d4e1014366f7"
+  url "https://downloads.armortext.co/cli/0.15.5/armortext-client-cli-0.15.5.tgz"
+  sha256 "edc8caef2b7a6acb31792d6cb67923cb7caaba301a9eb9748990e44308bfcd57"
   license :cannot_represent
 
   depends_on "node"
@@ -13,28 +13,28 @@ class ArmortextCli < Formula
   on_macos do
     on_arm do
       resource "core-program" do
-        url "https://cdn.armortext.com/development/downloads/cli/0.14.2/armortext-client-cli-darwin-arm64-0.14.2.tgz"
-        sha256 "151b3da87960769c65c894c1db59d1d14e720e8057a6d42c25c4373cd4ec07cf"
+        url "https://downloads.armortext.co/cli/0.15.5/armortext-client-cli-darwin-arm64-0.15.5.tgz"
+        sha256 "e39c5a44687376869894b4693440d9ca554d212148d0454401cbb2140e6bbae6"
       end
     end
     on_intel do
       resource "core-program" do
-        url "https://cdn.armortext.com/development/downloads/cli/0.14.2/armortext-client-cli-darwin-x64-0.14.2.tgz"
-        sha256 "bd85fd6f8f560bb5a71b90c82140c0ddf241219c1b85f64e9707edea9eaf1260"
+        url "https://downloads.armortext.co/cli/0.15.5/armortext-client-cli-darwin-x64-0.15.5.tgz"
+        sha256 "23c5e96d776543648e18e81a4c47947e54b9b0cd1bb3a90dd3aefa2351bbc9d5"
       end
     end
   end
   on_linux do
     on_arm do
       resource "core-program" do
-        url "https://cdn.armortext.com/development/downloads/cli/0.14.2/armortext-client-cli-linux-arm64-0.14.2.tgz"
-        sha256 "ed695b0f278e96f1cab529d9662f4aa35bf0c7d6b1dcc78c3840288c775a4dbf"
+        url "https://downloads.armortext.co/cli/0.15.5/armortext-client-cli-linux-arm64-0.15.5.tgz"
+        sha256 "d5c19694d765f8870a42f884673fef9c99f2290638fde233b43b9c993d660579"
       end
     end
     on_intel do
       resource "core-program" do
-        url "https://cdn.armortext.com/development/downloads/cli/0.14.2/armortext-client-cli-linux-x64-0.14.2.tgz"
-        sha256 "5d0dcb700ad598d39c8e1467781ea44c15e881064bc0abec5b52371d7e3a87a8"
+        url "https://downloads.armortext.co/cli/0.15.5/armortext-client-cli-linux-x64-0.15.5.tgz"
+        sha256 "091a6ee963841ef01d108fb41c81d70f12b84f856f2f49c118293fbe86ab6e69"
       end
     end
   end
@@ -63,8 +63,8 @@ class ArmortextCli < Formula
       plans/client_cli_publishing.md in armortext-docs).
       Each data folder needs its own backend:
         armortext backend start --node --backend store --engine sqlcipher --profile <folder>
-      A client and a backend must come from the same contract version: 0.14 doesn't talk to a
-      backend that 0.9 started. Stop the backend before you upgrade, and start it again after.
+      A client and a backend must come from the same contract version: 0.15 doesn't talk to a
+      backend that an older one started. Stop the backend before you upgrade, and start it again after.
     EOS
   end
 
