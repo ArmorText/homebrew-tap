@@ -2,8 +2,8 @@ cask "armortext-desktop-debug" do
   arch arm: "mac64a", intel: "mac64"
 
   version "3.0.0"
-  sha256 arm:   "4ad033f9a33354e85426ee42d1f30137643e4ddab089acf1db69f4bccdb92253",
-         intel: "dc8169c3172d63bf82d572f7facbf6ecdfdb32b6ea546d53b9b0e279aa91513e"
+  sha256 arm:   "c82cd6095b0a95f610e4eb7c123edb07d6b4bcc95faa95722d5a8d007cfd5f54",
+         intel: "5119987ad14e112d2945675613c12adf4ad63717908e9e814d1dbb887b14d905"
 
   url "https://downloads.armortext.co/desktop/debug/#{version}/ArmorText-#{version}-#{arch}.dmg"
   name "ArmorText (Debug)"
