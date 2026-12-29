@@ -2,8 +2,8 @@ cask "armortext-desktop" do
   arch arm: "mac64a", intel: "mac64"
 
   version "3.0.0"
-  sha256 arm:   "6f905046c1fa2e88d68aa08c5d3154ebd36c442f3198a9497a861c0deae3acca",
-         intel: "5bf699566dffb890e5d5153fc3704fec9ee644cea85c36793013df384e8d1c3c"
+  sha256 arm:   "c2aa32bec8d47c615941806990c322a61ec398af92de24f76bc63eb4fbef7e42",
+         intel: "469824d7d45ea73796905c3db00b81dafe2c02e6b6f4b1efb23e380b09ec1c19"
 
   url "https://downloads.armortext.co/desktop/release/#{version}/ArmorText-#{version}-#{arch}.dmg"
   name "ArmorText"
