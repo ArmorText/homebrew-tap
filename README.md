@@ -19,6 +19,7 @@ Alternatively, you can add the tap to your local Homebrew installation to make u
 
 ```bash
 brew tap armortext/tap
+brew trust armortext/tap
 brew install armortext-desktop
 ```
 
@@ -102,6 +103,28 @@ brew update
 ```bash
 brew upgrade armortext-desktop
 ```
+
+#### New builds with the same version
+
+On the `dev/` branches, the cask's version ends with the build number, for example `3.0.0,152`, so Homebrew sees each new build. Pin the app if a regular `brew upgrade` should leave it alone:
+
+```bash
+brew pin --cask armortext-desktop
+```
+
+Check for a new build. A pull in the tap is faster than `brew update` and works in every Homebrew mode:
+
+```bash
+(cd "$(brew --repository armortext/tap)" && git pull --ff-only --quiet && HOMEBREW_NO_AUTO_UPDATE=1 brew outdated --cask --verbose armortext-desktop)
+```
+
+Upgrade the pinned app:
+
+```bash
+(brew unpin --cask armortext-desktop; HOMEBREW_NO_AUTO_UPDATE=1 brew upgrade --cask armortext-desktop; brew pin --cask armortext-desktop)
+```
+
+For the debug build, use `armortext-desktop-debug` in these commands.
 
 Use any of the six branch names in place of `dev/universal`, in both the `set-head` and the `checkout`. To go back to the tap's default branch, `main`, point the tap at it and check it out the same way:
 
