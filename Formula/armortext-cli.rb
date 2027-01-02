@@ -3,8 +3,8 @@ require "json"
 class ArmortextCli < Formula
   desc "ArmorText command-line client and MCP server (the armortext command)"
   homepage "https://armortext.com/"
-  url "https://downloads.armortext.co/cli/0.16.0/armortext-client-cli-0.16.0.tgz"
-  sha256 "d1439b826ed496eb32191722203e92c8fb70709c4e03b652da26f37c4befa7a5"
+  url "https://downloads.armortext.co/cli/0.16.2/armortext-client-cli-0.16.2.tgz"
+  sha256 "abe8f214f8e956e7fe5198b1ad7bab5ff8b8e3b71216f6842960440e8ea8d83d"
   license :cannot_represent
 
   depends_on "node"
@@ -13,28 +13,28 @@ class ArmortextCli < Formula
   on_macos do
     on_arm do
       resource "core-program" do
-        url "https://downloads.armortext.co/cli/0.16.0/armortext-client-cli-darwin-arm64-0.16.0.tgz"
-        sha256 "449cadeb512ac418a2e7496ab76052b84e959b089e3743911e444ddcbd7ccf6f"
+        url "https://downloads.armortext.co/cli/0.16.2/armortext-client-cli-darwin-arm64-0.16.2.tgz"
+        sha256 "ae89d62d3c050feecfa6f7b7f08aef76dbe0954e7555aca73fd1cc11de4cdaf1"
       end
     end
     on_intel do
       resource "core-program" do
-        url "https://downloads.armortext.co/cli/0.16.0/armortext-client-cli-darwin-x64-0.16.0.tgz"
-        sha256 "02261e5fba60ce1d1a2de12fc0d6036a8a7f83385e4f7445373b1185ceb71b4e"
+        url "https://downloads.armortext.co/cli/0.16.2/armortext-client-cli-darwin-x64-0.16.2.tgz"
+        sha256 "c8672581880395c03eb096007bc0e324abe00605196f2b33d87d4e2f2d315448"
       end
     end
   end
   on_linux do
     on_arm do
       resource "core-program" do
-        url "https://downloads.armortext.co/cli/0.16.0/armortext-client-cli-linux-arm64-0.16.0.tgz"
-        sha256 "fe55f694e9a4286f03c8d9312082b0b707afc058418a8fca70843693e9e3af42"
+        url "https://downloads.armortext.co/cli/0.16.2/armortext-client-cli-linux-arm64-0.16.2.tgz"
+        sha256 "100ba5fc5a467614023ec5d4f38a5e30c67dd3e9bf77fc573dbf07194b6ce7a3"
       end
     end
     on_intel do
       resource "core-program" do
-        url "https://downloads.armortext.co/cli/0.16.0/armortext-client-cli-linux-x64-0.16.0.tgz"
-        sha256 "715308bfc2ad6a2a1380bbf6d5695da99f8d3b9a6fdae592f13d86af60d7fed2"
+        url "https://downloads.armortext.co/cli/0.16.2/armortext-client-cli-linux-x64-0.16.2.tgz"
+        sha256 "aad4e3f7a0e88e36ea23aea3a73ba107d717cb9479dabc5a32d7d6b29481bb57"
       end
     end
   end
